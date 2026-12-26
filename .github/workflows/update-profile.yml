@@ -1,0 +1,29 @@
+name: Update Recent Activity
+
+on:
+  schedule:
+    # Runs once daily at 00:00 UTC (08:00 SGT)
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+jobs:
+  update_recent_activity:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Refresh recently pushed repositories
+        run: python3 scripts/update_recent_activity.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit if changed
+        run: |
+          git diff --quiet README.md && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git commit -am "Update recent activity"
+          git pull --rebase origin main
+          git push
