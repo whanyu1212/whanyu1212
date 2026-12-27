@@ -18,7 +18,7 @@
 - **[Krill.jl](https://github.com/whanyu1212/Krill.jl)** — Lightweight agent framework in pure Julia.
 
 <!-- RECENT:START -->
-**Recently pushed:** [Wisp](https://github.com/whanyu1212/Wisp) *(Dec 26)* · [NimbleAgents.jl](https://github.com/whanyu1212/NimbleAgents.jl) *(Dec 26)* · [gem-dota](https://github.com/whanyu1212/gem-dota) *(Dec 25)*
+**Recently pushed:** [NimbleAgents.jl](https://github.com/whanyu1212/NimbleAgents.jl) *(Dec 27)* · [Wisp](https://github.com/whanyu1212/Wisp) *(Dec 26)* · [gem-dota](https://github.com/whanyu1212/gem-dota) *(Dec 26)*
 <!-- RECENT:END -->
 
 ---
