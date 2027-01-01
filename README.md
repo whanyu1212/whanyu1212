@@ -18,7 +18,7 @@
 - **[Krill.jl](https://github.com/whanyu1212/Krill.jl)** — Lightweight agent framework in pure Julia.
 
 <!-- RECENT:START -->
-**Recently pushed:** [learning-rust](https://github.com/whanyu1212/learning-rust) *(Dec 31)* · [Wisp](https://github.com/whanyu1212/Wisp) *(Dec 31)* · [QuantRL-Lab](https://github.com/whanyu1212/QuantRL-Lab) *(Dec 31)*
+**Recently pushed:** [QuantRL-Lab](https://github.com/whanyu1212/QuantRL-Lab) *(Jan 1)* · [Wisp](https://github.com/whanyu1212/Wisp) *(Jan 1)* · [design-field-notes](https://github.com/whanyu1212/design-field-notes) *(Dec 31)*
 <!-- RECENT:END -->
 
 ---
